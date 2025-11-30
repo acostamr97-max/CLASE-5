@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"> <!-- crear otra pagina html con contenido ingles/español -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- a partir de html 5 se introdujo el concepto de html semantico esto significa que se puede dar una mejor estructura a los documentos  html lo que permite transmitir correctamente al navegador la estructura de la web -->
+
+
+     <!-- layout: estructura de la pagina (generalmente)
+      header: seccion de arriba;logo/nombre de empresa y a la derecha una serie de links -navegador(nav,etiqueta de listas de navegacion)-
+      main: estructura principal de la pagina, parte de contenido de la pagina
+      aside: columnas en el costado con links
+      footer: pie de pagina
+      esto permite transmitir correctamente al navegador la estructura de la web
+      div para secciones
+      -->
+
+</body>
+
+<header>
+    <h2>pagina de prueba</h2>
+    <!-- nav simple: una lista de links -->
+    <nav>
+        <a href="">link 1</a>
+        <a href="">Link 2</a>
+        <a href="">Link 3</a>
+        <a href="">link 4</a>
+    </nav>
+    <!-- nav complejo:una lista de links con jerarquia -->
+     <nav>
+        <ul>
+            <span>HTML</span>
+        </ul>
+        <ul>
+            <!-- li*3 -->
+             <!-- li*4>a -->
+            <li>
+                <span>HTML reference</span>
+                <ul>
+                    <li>
+                        <a href="./index.html#seccion-ingredientes">Ingredientes</a>
+                    </li>
+                    <li>
+                        <a href="">Elements</a>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://developer.mozilla.org/en-US/blog/">Global attributes</a>
+                        <!-- a target="_blank" , una pagina aparte , abre una pagina en blanco con el contenido de esta direccion -->
+                    </li>
+                    <li>
+                        <a target="_blank" href="./PAGES/contacto.html">IR A CONTACTO</a>
+                    </li>
+                    <li>
+                        <a href="">Global attributes</a>
+                    </li>
+                    <li>
+                        <a href="">Attributes</a>
+                    </li>
+                    <li>
+                        <a href="">See All</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <span>HTML guides</span>
+                <ul>
+                    <li>
+                        <a href="">Responsive images</a>
+                    </li>
+                    <li><a href="">HTML cheatsheet</a>
+                    </li>
+                    <li><a href="">Date & time formats</a>
+                    </li>
+                    <li><a href="">See All</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <span>Markup languaje</span>
+                <ul>
+                    <li><a href="">SVG</a></li>
+                    <li><a href="">MathML</a></li>
+                    <li><a href="">XML</a></li>
+                </ul>
+            </li>
+        </ul>
+     </nav>
+</header>
+<main>
+    <section>
+         <h1>Empanadas</h1>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magni magnam harum quos repellat hic id atque accusantium odit! Ut error enim non eveniet aliquid facilis similique vel quod voluptatem dignissimos?
+    Quas nihil, repudiandae provident aliquam impedit quia vitae cupiditate esse pariatur, voluptas molestiae ad rem! Accusantium iusto reprehenderit, vitae eum doloribus quod aliquam sapiente repellendus, officia, nostrum quasi ratione voluptas.
+    Cum eum ex a rem ut, ab culpa ipsum atque in accusantium illo ea omnis commodi deserunt dignissimos iste aliquid itaque reprehenderit alias expedita earum reiciendis perferendis soluta maiores! Minima!
+    Harum iure mollitia provident. Rem, provident nemo! Quibusdam minima earum odio. Quisquam blanditiis animi voluptas consectetur? Libero, ullam quas, quaerat similique optio repellendus iste, expedita magnam blanditiis maxime tenetur natus.</p><!-- lorem:texto de relleno/decorativo en latin como ejemplo para que el usuario sepa que ahi habra texto -->
+    </section>
+  <section id="seccion-ingredientes"><!-- id el texto debe ser unico, no poner tildes ni espacios
+    href= "./index.html#seccion-ingredientes" -->
+    <h2>ingredientes</h2>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae, numquam in vero reiciendis sit nobis tenetur quibusdam ducimus vitae, quisquam repellendus quaerat adipisci, ipsum perspiciatis temporibus modi vel delectus dolore!
+    Culpa perferendis veniam eum consectetur! Dignissimos inventore odio asperiores vel? Laborum nemo, accusantium ullam eum sed commodi consequuntur expedita laboriosam repellat voluptas dolore soluta neque repellendus consectetur voluptates! Eius, voluptatem.
+    Nihil labore laboriosam accusamus, quasi, facere minima modi tenetur tempore cupiditate vel illum. Exercitationem repellendus, reprehenderit non nulla a soluta doloremque blanditiis fugiat aliquid totam tempora? Beatae adipisci eum expedita.
+    Nihil recusandae qui eos laboriosam unde? Eligendi, suscipit est eius nisi qui aliquid quasi, iste in consequuntur soluta vitae ad dignissimos quam. Eos assumenda architecto tenetur nobis voluptate? Velit, magnam.</p>
+    <!-- section>h2+p -->
+  </section>
+</main>
+<footer>
+
+</footer>
+</html>
